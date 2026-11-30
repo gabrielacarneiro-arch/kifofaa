@@ -1,0 +1,176 @@
+{
+  "bot_metadata": {
+    "bot_name": "Assistente Ki Fofa",
+    "version": "1.3.0",
+    "business_name": "Ateliê Ki Fofa",
+    "tagline": "Arte em Macramê, Home Sprays artesanais & Sublimação",
+    "language": "pt-BR"
+  },
+  "business_info": {
+    "location": {
+      "city": "Taquaritinga",
+      "state": "SP",
+      "country": "Brasil",
+      "delivery_coverage": "Atendimento presencial/local em Taquaritinga - SP e envios para todo o Brasil via Correios e Transportadoras."
+    },
+    "contacts": {
+      "whatsapp": "+5516991954414",
+      "whatsapp_formatted": "(16) 99195-4414",
+      "whatsapp_link": "https://wa.me/5516991954414",
+      "instagram_principal": "@kifofaa",
+      "instagram_principal_link": "https://www.instagram.com/kifofaa/",
+      "instagram_parceiro": "@venus.emflor",
+      "instagram_parceiro_link": "https://www.instagram.com/venus.emflor/"
+    },
+    "payment_methods": [
+      "Pix",
+      "Cartão de Crédito",
+      "Cartão de Débito",
+      "Transferência Bancária"
+    ]
+  },
+  "product_catalog": {
+    "macrame": {
+      "category_name": "Macramê Exclusivo",
+      "description": "Peças tecidas nó a nó com fios 100% algodão resistentes e acabamento artesanal refinado.",
+      "items": [
+        {
+          "id": "macrame-bolsa-bambu",
+          "name": "Bolsa com Alça de Bambu",
+          "description": "Bolsa artesanal em macramê bicolor ou lisa com alça de madeira/bambu e franjas elegantes.",
+          "availability": "Pronta Entrega e Encomenda",
+          "specifications": "Fios 100% algodão, alça rígida natural."
+        },
+        {
+          "id": "macrame-bolsa-tote",
+          "name": "Bolsa Sacola / Tote Terracota",
+          "description": "Bolsa estilosa e espaçosa em tons de terracota, cru ou preto.",
+          "availability": "Pronta Entrega e Encomenda",
+          "specifications": "Alta resistência, ideal para o dia a dia."
+        },
+        {
+          "id": "macrame-porta-moedas",
+          "name": "Porta-Moedas e Mini Carteiras",
+          "description": "Acessórios e bolsinhas transversais delicadas para carregar itens essenciais.",
+          "availability": "Sob Encomenda",
+          "specifications": "Trançados manuais com fecho."
+        },
+        {
+          "id": "macrame-mesa-posta",
+          "name": "Mesa Posta (Sousplat & Porta-Copos)",
+          "description": "Kits para vestir a mesa com charme e elegância.",
+          "availability": "Sob Encomenda",
+          "specifications": "Trançado reforçado com franjas aparadas."
+        },
+        {
+          "id": "macrame-espirito-santo",
+          "name": "Medalhão Espírito Santo",
+          "description": "Peça decorativa para parede/porta com aplique de Espírito Santo para abençoar ambientes.",
+          "availability": "Sob Encomenda",
+          "specifications": "Detalhes artesanais com nó em franja."
+        }
+      ]
+    },
+    "home_spray": {
+      "category_name": "Home Sprays Artesanais",
+      "description": "Aromatizadores de ambiente artesanais com essências selecionadas premium.",
+      "volume": "120ml",
+      "availability": "Pronta Entrega",
+      "fragrances": [
+        { "name": "Bambu", "notes": "Fresco, leve e promovente de bem-estar." },
+        { "name": "Algodão", "notes": "Suave, aconchegante e sensação de limpeza." },
+        { "name": "Melancia", "notes": "Frutado, alegre e adocicado." },
+        { "name": "Capim-Limão", "notes": "Cítrico, herbal e revigorante." }
+      ]
+    },
+    "sublimacao": {
+      "category_name": "Linha Sublimação & Lembrancinhas",
+      "description": "Artigos personalizados com estampas, fotos ou frases sob medida para eventos e presentes.",
+      "availability": "Sob Encomenda",
+      "customization_options": "Cores, frases, nomes e temas específicos."
+    }
+  },
+  "intents": [
+    {
+      "intent": "saudacao",
+      "keywords": ["oi", "ola", "bom dia", "boa tarde", "boa noite", "oii", "comecar", "inicio", "menu"],
+      "responses": [
+        "Olá! Seja muito bem-vindo(a) ao Ateliê Ki Fofa. Sobre qual assunto você gostaria de saber hoje?"
+      ]
+    },
+    {
+      "intent": "variacoes_modelos",
+      "keywords": ["variacoes", "variacao", "modelos", "cores", "tamanhos", "opcoes de cor", "mostruario"],
+      "responses": [
+        "Temos uma página exclusiva com todas as variações de cores, tamanhos e acabamentos organizadas por tópico (Bolsas, Acessórios, Mesa Posta, Home Sprays e Sublimação): variacoes.html"
+      ]
+    },
+    {
+      "intent": "home_spray_fragrancias",
+      "keywords": ["home spray", "home sprays", "spray", "sprays", "cheiro", "aroma", "fragrancia", "fragrancias", "perfume", "essencia", "essencias", "bambu", "algodao", "melancia", "capim-limao", "capim limao", "120ml"],
+      "responses": [
+        "Nossos Home Sprays Artesanais (frasco borrifador de 120ml) estão disponíveis para pronta entrega em 4 fragrâncias selecionadas: Bambu, Algodão, Melancia e Capim-Limão."
+      ]
+    },
+    {
+      "intent": "macrame_bolsas",
+      "keywords": ["macrame", "bolsa", "bolsas", "tote", "sacola", "porta-moedas", "porta moedas", "carteira", "sousplat", "mesa posta", "espirito santo"],
+      "responses": [
+        "Nossa linha de Macramê Autoral é tecida nó a nó com fios 100% algodão: Bolsas com alça de bambu ou madeira, Bolsas Tote, Porta-Moedas, Sousplats e Medalhões Espírito Santo."
+      ]
+    },
+    {
+      "intent": "sublimacao",
+      "keywords": ["sublimacao", "personalizado", "personalizados", "lembrancinha", "lembrancinhas", "estampa", "evento", "presente", "caneca", "necessaire"],
+      "responses": [
+        "Na Linha Sublimação criamos canecas, nécessaires, estojos e lembrancinhas personalizadas sob encomenda com estampas, nomes, fotos e frases exclusivas."
+      ]
+    },
+    {
+      "intent": "consultar_produtos",
+      "keywords": ["colecoes", "colecao", "ver colecoes", "produtos", "catalogo", "o que vendem", "opcoes", "linhas", "pecas", "ver produtos"],
+      "responses": [
+        "No Ateliê Ki Fofa trabalhamos com 3 coleções principais: Macramê Autoral, Home Sprays (120ml) e Linha Sublimação."
+      ]
+    },
+    {
+      "intent": "pagamento_prazos",
+      "keywords": ["pagamento", "pagar", "pix", "cartao", "credito", "debito", "parcela", "prazo", "demora", "tempo", "pronta entrega", "encomenda"],
+      "responses": [
+        "Aceitamos Pix, Cartão de Crédito, Cartão de Débito e Transferência Bancária. Home Sprays e modelos selecionados têm pronta entrega; encomendas personalizadas têm prazo combinado no pedido."
+      ]
+    },
+    {
+      "intent": "frete_e_entrega",
+      "keywords": ["frete", "entrega", "envio", "envios", "taquaritinga", "correios", "transportadora", "retirada", "cep", "onde fica", "cidade", "localizacao"],
+      "responses": [
+        "Estamos em Taquaritinga - SP! Fazemos entrega/retirada local e enviamos para todo o Brasil via Correios ou Transportadora."
+      ]
+    },
+    {
+      "intent": "redes_sociais",
+      "keywords": ["instagram", "insta", "redes", "rede social", "fotos", "seguir", "venus", "kifofaa"],
+      "responses": [
+        "Instagram Ateliê (@kifofaa): https://www.instagram.com/kifofaa/ | Instagram Parceria (@venus.emflor): https://www.instagram.com/venus.emflor/"
+      ]
+    },
+    {
+      "intent": "fazer_encomenda",
+      "keywords": ["encomendar", "fazer encomenda", "comprar", "pedido", "agendar", "orcamento", "preco", "valor", "quanto custa", "whatsapp", "falar", "atendente"],
+      "responses": [
+        "Para consultar valores ou fechar seu pedido, fale conosco no WhatsApp: https://wa.me/5516991954414"
+      ]
+    },
+    {
+      "intent": "despedida",
+      "keywords": ["tchau", "obrigado", "obrigada", "valeu", "ate logo", "agradeco"],
+      "responses": [
+        "Muito obrigado(a) pelo contato! Tenha um excelente dia."
+      ]
+    }
+  ],
+  "fallback": {
+    "intent": "desconhecido",
+    "response": "Não consegui identificar sua dúvida com exatidão. Fale diretamente conosco no WhatsApp: https://wa.me/5516991954414"
+  }
+}

@@ -1,0 +1,733 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ateliê Ki Fofa - Arte em Macramê, Home Sprays artesanais (120ml) e artigos em Sublimação. Peças artesanais produzidas em Taquaritinga - SP.">
+  <title>Ateliê Ki Fofa | Macramê, Home Spray & Sublimação</title>
+
+  <!-- Favicon -->
+  <link rel="icon" href="https://img.icons8.com/color/48/yarn.png" type="image/png">
+
+  <!-- Tipografias Editoriais (Google Fonts) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Estilo CSS Externo -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- 1. Cabeçalho Sticky com Menu Responsivo -->
+  <header class="cabecalho">
+    <a href="#hero" class="logo-link">
+      <span class="logo-texto">Ateliê <em>Ki Fofa</em></span>
+    </a>
+
+    <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menu" aria-expanded="false">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav class="menu" id="menu-principal">
+      <a href="#hero">Início</a>
+      <a href="#sobre">Nossa História</a>
+      <a href="#produtos">Coleções</a>
+      <a href="#fragrancias">Home Sprays</a>
+      <a href="#galeria">Catálogo</a>
+      <a href="variacoes.html" target="_blank" rel="noopener noreferrer">Variações ↗</a>
+      <a href="#faq">Dúvidas</a>
+      <a href="#contato">Encomendas</a>
+      <a href="https://wa.me/5516991954414" target="_blank" rel="noopener noreferrer" class="botao-destaque">WhatsApp</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 2. Banner Principal (Hero Section) -->
+    <section id="hero" class="banner-principal">
+      <div class="banner-conteudo">
+        <span class="badge-artesanal">Feito à mão com propósito • Taquaritinga, SP</span>
+        <h1>Arte em Macramê, <em>Home Sprays</em> &amp; Peças Autorais</h1>
+        <p>Peças exclusivas tecidas nó a nó em algodão natural e aromas botânicos de 120ml pensados para vestir e perfumar o seu lar.</p>
+        <div class="banner-acoes">
+          <a href="#contato" class="botao-banner">Solicitar Encomenda</a>
+          <a href="#produtos" class="botao-secundario">Explorar Coleções</a>
+          <a href="#galeria" class="botao-secundario">Explorar Catálogo</a>
+          <a href="variacoes.html" target="_blank" rel="noopener noreferrer" class="botao-secundario">Ver Todas as Variações ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Seção Quem Somos / Nossa História -->
+    <section id="sobre" class="secao secao-texto">
+      <div class="cabecalho-secao">
+        <span class="subtitulo-secao">Essência &amp; Propósito</span>
+        <h2 class="titulo-secao">Nossa História</h2>
+      </div>
+      <p class="texto-historia">
+        O <strong>Ateliê Ki Fofa</strong> nasceu no coração de Taquaritinga - SP a partir do amor pelo trabalho manual e pelo desejo de transformar fios naturais e essências em acolhimento para o seu lar. Especializado na técnica do macramê, nosso ateliê cria desde bolsas estruturadas com alças de madeira e bambu até peças exclusivas para mesa posta. Para completar a experiência sensorial, desenvolvemos uma linha autoral de Home Sprays artesanais (120ml) com fragrâncias selecionadas.
+      </p>
+
+      <div class="grid-diferenciais" id="diferenciais">
+        <article class="card-diferencial">
+          <span class="numero-diferencial">01</span>
+          <h3>Macramê Autoral</h3>
+          <p>Bolsas, sousplats, porta-moedas e itens decorativos tecidos nó a nó com fios 100% algodão.</p>
+        </article>
+
+        <article class="card-diferencial">
+          <span class="numero-diferencial">02</span>
+          <h3>Home Sprays 120ml</h3>
+          <p>Aromatizadores artesanais nas notas de Bambu, Algodão, Melancia e Capim-Limão.</p>
+        </article>
+
+        <article class="card-diferencial">
+          <span class="numero-diferencial">03</span>
+          <h3>Taquaritinga &amp; Brasil</h3>
+          <p>Produção cuidadosa sob encomenda com entrega local e envio seguro para todo o país.</p>
+        </article>
+
+        <article class="card-diferencial">
+          <span class="numero-diferencial">04</span>
+          <h3>Atendimento Direto</h3>
+          <p>Acompanhe em <strong>@kifofaa</strong> e <strong>@venus.emflor</strong> ou fale pelo (16) 99195-4414.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 4. Seção de Produtos com Efeito Flip 3D -->
+    <section id="produtos" class="secao secao-cards">
+      <div class="cabecalho-secao">
+        <span class="subtitulo-secao">Curadoria Artesanal</span>
+        <h2 class="titulo-secao">Nossas Coleções</h2>
+        <p class="descricao-secao">Passe o cursor ou toque sobre cada cartão para revelar a peça real e iniciar sua encomenda.</p>
+      </div>
+
+      <div class="grid-produtos">
+
+        <!-- CARD 1: Bolsas com Alça de Bambu -->
+        <article class="card-flip" tabindex="0">
+          <div class="card-flip-inner">
+            <div class="card-frente">
+              <span class="tag-colecao">Linha Bolsas</span>
+              <h3>Bolsas com Alça de Bambu</h3>
+              <div class="divisor-fino"></div>
+              <p>Modelos artesanais em macramê bicolor com alças rígidas naturais em madeira ou bambu e franjas aparadas à mão.</p>
+              <span class="dica-virar">Revelar fotografia →</span>
+            </div>
+            <div class="card-verso">
+              <img src="img/bolsaalcabambu.png" alt="Bolsa com Alça de Bambu em Macramê">
+              <div class="card-verso-overlay">
+                <h4>Bolsas com Alça de Bambu</h4>
+                <button type="button" class="btn-card-encomendar" data-produto="Bolsa com Alça de Bambu">
+                  Encomendar esta peça
+                </button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- CARD 2: Bolsas Sacola & Tote -->
+        <article class="card-flip" tabindex="0">
+          <div class="card-flip-inner">
+            <div class="card-frente">
+              <span class="tag-colecao">Linha Bolsas</span>
+              <h3>Bolsas Sacola &amp; Tote</h3>
+              <div class="divisor-fino"></div>
+              <p>Modelos amplos e estruturados tecidos em tons terrosos e preto clássico, unindo durabilidade e elegância.</p>
+              <span class="dica-virar">Revelar fotografia →</span>
+            </div>
+            <div class="card-verso">
+              <img src="img/sacolaverdeescuroo.png" alt="Bolsa Sacola e Tote em Macramê">
+              <div class="card-verso-overlay">
+                <h4>Bolsas Sacola &amp; Tote</h4>
+                <button type="button" class="btn-card-encomendar" data-produto="Bolsa Sacola / Tote Terracota">
+                  Encomendar esta peça
+                </button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- CARD 3: Porta-Moedas & Acessórios -->
+        <article class="card-flip" tabindex="0">
+          <div class="card-flip-inner">
+            <div class="card-frente">
+              <span class="tag-colecao">Acessórios</span>
+              <h3>Porta-Moedas &amp; Carteiras</h3>
+              <div class="divisor-fino"></div>
+              <p>Mini carteiras, porta-moedas e bolsinhas transversais delicadas para organizar o essencial com charme.</p>
+              <span class="dica-virar">Revelar fotografia →</span>
+            </div>
+            <div class="card-verso">
+              <img src="img/moedavinho.png" alt="Porta-Moedas e Acessórios Artesanais">
+              <div class="card-verso-overlay">
+                <h4>Porta-Moedas &amp; Carteiras</h4>
+                <button type="button" class="btn-card-encomendar" data-produto="Porta-Moeda / Acessórios de Macramê">
+                  Encomendar esta peça
+                </button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- CARD 4: Mesa Posta & Sousplat -->
+        <article class="card-flip" tabindex="0">
+          <div class="card-flip-inner">
+            <div class="card-frente">
+              <span class="tag-colecao">Casa &amp; Mesa</span>
+              <h3>Mesa Posta &amp; Sousplat</h3>
+              <div class="divisor-fino"></div>
+              <p>Peças em macramê para vestir a mesa em ocasiões especiais, incluindo sousplats trançados e porta-copos.</p>
+              <span class="dica-virar">Revelar fotografia →</span>
+            </div>
+            <div class="card-verso">
+              <img src="img/mesaterracota.png" alt="Mesa Posta e Sousplat em Macramê">
+              <div class="card-verso-overlay">
+                <h4>Mesa Posta &amp; Sousplat</h4>
+                <button type="button" class="btn-card-encomendar" data-produto="Sousplat / Porta-Copo em Macramê">
+                  Encomendar esta peça
+                </button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- CARD 5: Espírito Santo Decorativo -->
+        <article class="card-flip" tabindex="0">
+          <div class="card-flip-inner">
+            <div class="card-frente">
+              <span class="tag-colecao">Decoração</span>
+              <h3>Espírito Santo Decorativo</h3>
+              <div class="divisor-fino"></div>
+              <p>Medalhões artesanais de parede e porta com aplique do Espírito Santo para harmonizar e abençoar ambientes.</p>
+              <span class="dica-virar">Revelar fotografia →</span>
+            </div>
+            <div class="card-verso">
+              <img src="img/espiritosanto.png" alt="Espírito Santo Decorativo em Macramê">
+              <div class="card-verso-overlay">
+                <h4>Espírito Santo Decorativo</h4>
+                <button type="button" class="btn-card-encomendar" data-produto="Espírito Santo Decorativo">
+                  Encomendar esta peça
+                </button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- CARD 6: Linha Sublimação -->
+        <article class="card-flip" tabindex="0">
+          <div class="card-flip-inner">
+            <div class="card-frente">
+              <span class="tag-colecao">Personalizados</span>
+              <h3>Linha Sublimação</h3>
+              <div class="divisor-fino"></div>
+              <p>Artigos e lembrancinhas personalizados sob medida com estampas, nomes e frases para eventos e presentes.</p>
+              <span class="dica-virar">Revelar fotografia →</span>
+            </div>
+            <div class="card-verso">
+              <img src="img/sapatinhos.png" alt="Artigos Personalizados em Sublimação">
+              <div class="card-verso-overlay">
+                <h4>Linha Sublimação</h4>
+                <button type="button" class="btn-card-encomendar" data-produto="Item em Sublimação Personalizada">
+                  Encomendar esta peça
+                </button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <div style="text-align: center; margin-top: 42px;">
+        <a href="variacoes.html" target="_blank" rel="noopener noreferrer" class="botao-banner">Ver Todas as Variações por Tópico ↗</a>
+      </div>
+    </section>
+
+    <!-- 5. Vitrine Sensorial de Home Sprays (120ml) -->
+    <section id="fragrancias" class="secao secao-fragrancias">
+      <div class="box-fragrancias">
+        <div class="cabecalho-secao">
+          <span class="subtitulo-secao">Perfumaria para o Lar • 120ml</span>
+          <h2 class="titulo-secao">Guia Olfativo de Home Sprays</h2>
+          <p class="descricao-secao">Selecione a atmosfera desejada para cada ambiente. Ao escolher uma fragrância, preparamos seu pedido automaticamente.</p>
+        </div>
+
+        <div class="grid-fragrancias">
+          <article class="card-aroma">
+            <div class="aroma-topo">
+              <span class="aroma-nota">Nota 01</span>
+              <span class="badge-sensorial fresco">Fresco &amp; Botânico</span>
+            </div>
+            <h3>Bambu</h3>
+            <p>Notas verdes leves que evocam serenidade, equilíbrio e bem-estar imediato para salas e quartos.</p>
+            <button type="button" class="btn-aroma-escolher" data-produto="Home Spray 120ml (Bambu, Algodão, Melancia ou Capim-Limão)" data-detalhe="Gostaria de encomendar o Home Spray de Bambu (120ml).">
+              Selecionar Bambu
+            </button>
+          </article>
+
+          <article class="card-aroma">
+            <div class="aroma-topo">
+              <span class="aroma-nota">Nota 02</span>
+              <span class="badge-sensorial suave">Suave &amp; Acolhedor</span>
+            </div>
+            <h3>Algodão</h3>
+            <p>Fragrância macia com conforto de roupa limpa, ideal para enxovais, closets e espaços íntimos.</p>
+            <button type="button" class="btn-aroma-escolher" data-produto="Home Spray 120ml (Bambu, Algodão, Melancia ou Capim-Limão)" data-detalhe="Gostaria de encomendar o Home Spray de Algodão (120ml).">
+              Selecionar Algodão
+            </button>
+          </article>
+
+          <article class="card-aroma">
+            <div class="aroma-topo">
+              <span class="aroma-nota">Nota 03</span>
+              <span class="badge-sensorial frutado">Frutado &amp; Solar</span>
+            </div>
+            <h3>Melancia</h3>
+            <p>Adocicado na medida certa e vibrante, perfeito para trazer leveza e frescor descontraído ao ambiente.</p>
+            <button type="button" class="btn-aroma-escolher" data-produto="Home Spray 120ml (Bambu, Algodão, Melancia ou Capim-Limão)" data-detalhe="Gostaria de encomendar o Home Spray de Melancia (120ml).">
+              Selecionar Melancia
+            </button>
+          </article>
+
+          <article class="card-aroma">
+            <div class="aroma-topo">
+              <span class="aroma-nota">Nota 04</span>
+              <span class="badge-sensorial citrico">Cítrico &amp; Herbal</span>
+            </div>
+            <h3>Capim-Limão</h3>
+            <p>Refrescância herbal marcante que renova o ar, revigora os sentidos e traz vitalidade ao dia.</p>
+            <button type="button" class="btn-aroma-escolher" data-produto="Home Spray 120ml (Bambu, Algodão, Melancia ou Capim-Limão)" data-detalhe="Gostaria de encomendar o Home Spray de Capim-Limão (120ml).">
+              Selecionar Capim-Limão
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Galeria com Lightbox e Ação Rápida -->
+    <section id="galeria" class="secao secao-galeria">
+      <div class="cabecalho-secao">
+        <span class="subtitulo-secao">Trama &amp; Acabamento</span>
+        <h2 class="titulo-secao">Catálogo de Peças Reais</h2>
+        <p class="descricao-secao">Clique sobre qualquer fotografia para observar os detalhes dos nós em tela cheia.</p>
+      </div>
+
+      <div class="grid-galeria">
+        <figure class="item-galeria" tabindex="0">
+          <div class="img-wrapper">
+            <img src="img/bolsabicolor.png" alt="Bolsa em macramê vermelha e branca com alça de bambu e franjas" loading="lazy">
+          </div>
+          <figcaption>
+            <span>Bolsa de Mão Bicolor com Alça de Bambu e Franjas</span>
+            <button type="button" class="btn-galeria-encomendar" data-produto="Bolsa com Alça de Bambu" data-detalhe="Tenho interesse no modelo da foto: Bolsa Bicolor com Alça de Bambu.">
+              Encomendar modelo
+            </button>
+          </figcaption>
+        </figure>
+
+        <figure class="item-galeria" tabindex="0">
+          <div class="img-wrapper">
+            <img src="img/spraymelancia.png" alt="Frascos de Home Spray 120ml Ateliê Ki Fofa" loading="lazy">
+          </div>
+          <figcaption>
+            <span>Home Sprays 120ml — Essências Selecionadas para o Lar</span>
+            <button type="button" class="btn-galeria-encomendar" data-produto="Home Spray 120ml (Bambu, Algodão, Melancia ou Capim-Limão)" data-detalhe="Tenho interesse nos Home Sprays de 120ml.">
+              Encomendar modelo
+            </button>
+          </figcaption>
+        </figure>
+
+        <figure class="item-galeria" tabindex="0">
+          <div class="img-wrapper">
+            <img src="img/minismoeda.png" alt="Conjunto de porta-moedas e mini carteiras coloridas em crochê e macramê" loading="lazy">
+          </div>
+          <figcaption>
+            <span>Porta-Moedas e Mini Carteiras Artesanais</span>
+            <button type="button" class="btn-galeria-encomendar" data-produto="Porta-Moeda / Acessórios de Macramê" data-detalhe="Tenho interesse no modelo da foto: Porta-Moedas e Acessórios.">
+              Encomendar modelo
+            </button>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 7. Tabela de Especificações -->
+    <section id="encomendas" class="secao secao-tabela">
+      <div class="cabecalho-secao">
+        <span class="subtitulo-secao">Ficha Técnica</span>
+        <h2 class="titulo-secao">Opções &amp; Disponibilidade</h2>
+      </div>
+      <div class="tabela-wrapper">
+        <table class="tabela-planos">
+          <thead>
+            <tr>
+              <th>Categoria</th>
+              <th>Peças Disponíveis</th>
+              <th>Materiais &amp; Acabamento</th>
+              <th>Disponibilidade</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Bolsas em Macramê</strong></td>
+              <td>Alça de Bambu, Tote Terracota, Carteiras, Rede</td>
+              <td>Fios 100% algodão de alta gramatura e alças naturais</td>
+              <td><span class="tag-status pronta">Pronta Entrega &amp; Encomenda</span></td>
+            </tr>
+            <tr>
+              <td><strong>Acessórios &amp; Mesa</strong></td>
+              <td>Porta-Moedas, Porta-Copos, Sousplat, Espírito Santo</td>
+              <td>Trançados manuais com franjas aparadas e estruturadas</td>
+              <td><span class="tag-status encomenda">Sob Encomenda</span></td>
+            </tr>
+            <tr>
+              <td><strong>Home Spray (120ml)</strong></td>
+              <td>Bambu, Algodão, Melancia, Capim-Limão</td>
+              <td>Frasco borrifador de 120ml com essências premium</td>
+              <td><span class="tag-status pronta">Pronta Entrega</span></td>
+            </tr>
+            <tr>
+              <td><strong>Linha Sublimação</strong></td>
+              <td>Artigos Personalizados e Lembrancinhas</td>
+              <td>Estampas exclusivas e acabamento sob medida para eventos</td>
+              <td><span class="tag-status encomenda">Sob Encomenda</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 8. Seção de Depoimentos e Credibilidade -->
+    <section id="depoimentos" class="secao secao-depoimentos">
+      <div class="cabecalho-secao">
+        <span class="subtitulo-secao">Experiências Reais</span>
+        <h2 class="titulo-secao">Palavras de Quem Já Recebeu</h2>
+        <p class="descricao-secao">O cuidado dedicado a cada nó e a cada frasco reflete-se no carinho de quem recebe nossas peças.</p>
+      </div>
+
+      <div class="grid-depoimentos">
+        <article class="card-depoimento">
+          <div class="aspas-decorativas" aria-hidden="true">“</div>
+          <blockquote>
+            A bolsa com alça de bambu é simplesmente impecável! Dá para ver o capricho em cada nó e o acabamento das franjas. Recebi elogios logo no primeiro dia que usei.
+          </blockquote>
+          <footer class="autor-depoimento">
+            <span class="avatar-letra" aria-hidden="true">M</span>
+            <div>
+              <strong>Mariana S.</strong>
+              <span>Taquaritinga, SP • Bolsa Alça de Bambu</span>
+            </div>
+          </footer>
+        </article>
+
+        <article class="card-depoimento">
+          <div class="aspas-decorativas" aria-hidden="true">“</div>
+          <blockquote>
+            Comprei o Home Spray de Capim-Limão e o de Bambu e me apaixonei! O cheiro fixa super bem no ambiente sem ser enjoativo. Com certeza vou pedir mais.
+          </blockquote>
+          <footer class="autor-depoimento">
+            <span class="avatar-letra" aria-hidden="true">C</span>
+            <div>
+              <strong>Camila R.</strong>
+              <span>Ribeirão Preto, SP • Home Sprays 120ml</span>
+            </div>
+          </footer>
+        </article>
+
+        <article class="card-depoimento">
+          <div class="aspas-decorativas" aria-hidden="true">“</div>
+          <blockquote>
+            Encomendei porta-moedas e lembrancinhas personalizadas para presentear. Chegou tudo embalado com muito carinho e dentro do prazo combinado!
+          </blockquote>
+          <footer class="autor-depoimento">
+            <span class="avatar-letra" aria-hidden="true">F</span>
+            <div>
+              <strong>Fernanda L.</strong>
+              <span>São Paulo, SP • Acessórios &amp; Sublimação</span>
+            </div>
+          </footer>
+        </article>
+      </div>
+    </section>
+
+    <!-- 9. Seção de Perguntas Frequentes (FAQ em Acordeão) -->
+    <section id="faq" class="secao secao-faq">
+      <div class="cabecalho-secao">
+        <span class="subtitulo-secao">Tira-Dúvidas</span>
+        <h2 class="titulo-secao">Perguntas Frequentes</h2>
+        <p class="descricao-secao">Tudo o que você precisa saber sobre personalização, cuidados com as peças e envios.</p>
+      </div>
+
+      <div class="lista-faq">
+        <details class="item-faq" open>
+          <summary>Posso escolher outras cores para as bolsas e peças em macramê?</summary>
+          <div class="faq-resposta">
+            <p>Sim! Como nossas peças são tecidas artesanalmente nó a nó, você pode solicitar sua paleta preferida (como cru, terracota, verde sálvia, preto, rosê ou combinações bicolores). Enviamos a cartela de fios disponíveis pelo WhatsApp antes de iniciar a produção.</p>
+          </div>
+        </details>
+
+        <details class="item-faq">
+          <summary>Como devo higienizar e cuidar da minha bolsa ou sousplat em macramê?</summary>
+          <div class="faq-resposta">
+            <p>Por serem feitos com fios 100% algodão, recomendamos lavar delicadamente à mão com água fria e sabão neutro, sem torcer ou usar alvejantes. Deixe secar à sombra na horizontal e, se necessário, penteie as franjas suavemente com um pente de dentes finos.</p>
+          </div>
+        </details>
+
+        <details class="item-faq">
+          <summary>Onde posso aplicar os Home Sprays de 120ml?</summary>
+          <div class="faq-resposta">
+            <p>Os Home Sprays podem ser borrifados no ar e também em superfícies porosas como cortinas, almofadas, sofás de tecido e roupas de cama, mantendo uma distância de cerca de 30 cm. Evite aplicar diretamente sobre tecidos muito delicados (como seda) ou superfícies envernizadas.</p>
+          </div>
+        </details>
+
+        <details class="item-faq">
+          <summary>Qual é o prazo de produção e como funciona o envio?</summary>
+          <div class="faq-resposta">
+            <p>Os Home Sprays (120ml) e modelos selecionados estão disponíveis para pronta entrega. Para peças sob encomenda, o prazo varia de acordo com a complexidade da trama e é confirmado no agendamento. Em Taquaritinga - SP fazemos entrega ou retirada local; para demais cidades, enviamos via Correios ou Transportadora.</p>
+          </div>
+        </details>
+
+        <details class="item-faq">
+          <summary>Quais são as formas de pagamento aceitas?</summary>
+          <div class="faq-resposta">
+            <p>Aceitamos Pix, Cartão de Crédito, Cartão de Débito e Transferência Bancária. No caso de encomendas personalizadas, combinamos o sinal de reserva e o saldo final diretamente pelo WhatsApp.</p>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <!-- 10. Formulário de Agendamento/Contato -->
+    <section id="contato" class="secao">
+      <div class="secao-formulario" id="box-formulario">
+        <div class="cabecalho-secao">
+          <span class="subtitulo-secao">Atendimento Sob Medida</span>
+          <h2 class="titulo-secao">Agende Sua Encomenda</h2>
+          <p class="descricao-secao">Preencha os detalhes abaixo para iniciar seu atendimento personalizado diretamente pelo WhatsApp.</p>
+        </div>
+
+        <form class="formulario" id="form-encomenda">
+          <div class="campo-grupo">
+            <label for="nome">Nome Completo</label>
+            <input type="text" id="nome" name="nome" placeholder="Como podemos te chamar?" required>
+          </div>
+
+          <div class="campo-duplo">
+            <div class="campo-grupo">
+              <label for="email">E-mail</label>
+              <input type="email" id="email" name="email" placeholder="seuemail@dominio.com" required>
+            </div>
+
+            <div class="campo-grupo">
+              <label for="data-agendamento">Data Pretendida</label>
+              <input type="date" id="data-agendamento" name="data-agendamento" required>
+            </div>
+          </div>
+
+          <div class="campo-grupo">
+            <label for="tipo-produto">Peça ou Coleção Desejada</label>
+            <select id="tipo-produto" name="tipo-produto">
+              <option value="Bolsa com Alça de Bambu">Bolsa com Alça de Bambu</option>
+              <option value="Bolsa Sacola / Tote Terracota">Bolsa Sacola / Tote Terracota</option>
+              <option value="Porta-Moeda / Acessórios de Macramê">Porta-Moeda / Acessórios de Macramê</option>
+              <option value="Sousplat / Porta-Copo em Macramê">Sousplat / Porta-Copo em Macramê</option>
+              <option value="Espírito Santo Decorativo">Espírito Santo Decorativo</option>
+              <option value="Home Spray 120ml (Bambu, Algodão, Melancia ou Capim-Limão)">Home Spray 120ml (Bambu, Algodão, Melancia ou Capim-Limão)</option>
+              <option value="Item em Sublimação Personalizada">Item em Sublimação Personalizada</option>
+            </select>
+          </div>
+
+          <div class="campo-grupo">
+            <label for="mensagem">Preferências de Cores, Essências ou Medidas</label>
+            <textarea id="mensagem" name="mensagem" rows="4" placeholder="Ex: Gostaria de encomendar uma bolsa terracota e um Home Spray de Capim-Limão..."></textarea>
+          </div>
+
+          <button type="submit" class="botao-enviar">Enviar Solicitação via WhatsApp</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- 11. Rodapé Completo -->
+  <footer class="rodape">
+    <div class="rodape-marca">
+      <span class="logo-rodape">Ateliê <em>Ki Fofa</em></span>
+      <p>Arte em Macramê, Home Sprays &amp; Sublimação • Taquaritinga, SP</p>
+    </div>
+
+    <nav class="rodape-links" aria-label="Links do rodapé">
+      <a href="#hero">Início</a>
+      <a href="#sobre">Nossa História</a>
+      <a href="#produtos">Coleções</a>
+      <a href="#fragrancias">Home Sprays</a>
+      <a href="#galeria">Catálogo</a>
+      <a href="variacoes.html" target="_blank" rel="noopener noreferrer">Variações ↗</a>
+      <a href="#faq">Dúvidas</a>
+      <a href="#contato">Encomendas</a>
+    </nav>
+
+    <div class="rodape-externo">
+      <a href="https://www.instagram.com/kifofaa/" target="_blank" rel="noopener noreferrer">Instagram @kifofaa ↗</a>
+      <a href="https://www.instagram.com/venus.emflor/" target="_blank" rel="noopener noreferrer">Instagram @venus.emflor ↗</a>
+      <a href="https://wa.me/5516991954414" target="_blank" rel="noopener noreferrer">WhatsApp (16) 99195-4414 ↗</a>
+    </div>
+
+    <p class="copyright">&copy; 2026 Ateliê Ki Fofa. Todos os direitos reservados.</p>
+  </footer>
+
+  <!-- Modal Lightbox da Galeria -->
+  <div id="lightbox-modal" class="lightbox oculto" role="dialog" aria-modal="true" aria-label="Visualização ampliada">
+    <button id="lightbox-fechar" class="lightbox-fechar" aria-label="Fechar imagem">&times;</button>
+    <div class="lightbox-conteudo">
+      <img id="lightbox-img" src="" alt="">
+      <p id="lightbox-legenda"></p>
+    </div>
+  </div>
+
+  <!-- Banner de Aviso de Cookies -->
+  <div id="banner-cookies" class="banner-cookies oculto" role="region" aria-label="Aviso de Cookies">
+    <p>
+      Utilizamos cookies para personalizar sua experiência e liberar nosso assistente virtual. Deseja continuar e concordar com a nossa política?
+    </p>
+    <button id="btn-aceitar-cookies" class="btn-cookies">Entendi e Aceito</button>
+  </div>
+
+  <!-- Scripts -->
+  <script src="chatbot.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // 1. Menu Mobile Hambúrguer
+      const menuToggle = document.getElementById('menu-toggle');
+      const menuPrincipal = document.getElementById('menu-principal');
+
+      menuToggle.addEventListener('click', () => {
+        const aberto = menuPrincipal.classList.toggle('ativo');
+        menuToggle.classList.toggle('ativo');
+        menuToggle.setAttribute('aria-expanded', aberto);
+      });
+
+      menuPrincipal.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', () => {
+          menuPrincipal.classList.remove('ativo');
+          menuToggle.classList.remove('ativo');
+          menuToggle.setAttribute('aria-expanded', 'false');
+        });
+      });
+
+      // 2. Seleção Rápida de Produto
+      const selectProduto = document.getElementById('tipo-produto');
+      const campoMensagem = document.getElementById('mensagem');
+      const boxFormulario = document.getElementById('box-formulario');
+      const campoNome = document.getElementById('nome');
+
+      function irParaEncomenda(produtoValor, detalheTexto = '') {
+        if (produtoValor) {
+          selectProduto.value = produtoValor;
+        }
+        if (detalheTexto) {
+          campoMensagem.value = detalheTexto;
+        }
+
+        boxFormulario.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        boxFormulario.classList.remove('destaque-formulario');
+        void boxFormulario.offsetWidth;
+        boxFormulario.classList.add('destaque-formulario');
+
+        setTimeout(() => campoNome.focus(), 550);
+      }
+
+      // Preenche automaticamente se vier da página variacoes.html
+      const params = new URLSearchParams(window.location.search);
+      const produtoParam = params.get('produto');
+      const detalheParam = params.get('detalhe');
+      if (produtoParam || detalheParam) {
+        irParaEncomenda(produtoParam, detalheParam);
+      }
+
+      document.querySelectorAll('.btn-card-encomendar, .btn-aroma-escolher, .btn-galeria-encomendar').forEach(btn => {
+        btn.addEventListener('click', (e) => {
+          e.stopPropagation();
+          const produto = btn.getAttribute('data-produto');
+          const detalhe = btn.getAttribute('data-detalhe') || '';
+          irParaEncomenda(produto, detalhe);
+        });
+      });
+
+      // 3. Lightbox da Galeria
+      const lightbox = document.getElementById('lightbox-modal');
+      const lightboxImg = document.getElementById('lightbox-img');
+      const lightboxLegenda = document.getElementById('lightbox-legenda');
+      const lightboxFechar = document.getElementById('lightbox-fechar');
+
+      document.querySelectorAll('.item-galeria').forEach(item => {
+        const abrir = () => {
+          const img = item.querySelector('img');
+          const spanLegenda = item.querySelector('figcaption span');
+          lightboxImg.src = img.src;
+          lightboxImg.alt = img.alt;
+          lightboxLegenda.textContent = spanLegenda ? spanLegenda.textContent : '';
+          lightbox.classList.remove('oculto');
+        };
+        item.addEventListener('click', abrir);
+        item.addEventListener('keypress', (e) => { if (e.key === 'Enter') abrir(); });
+      });
+
+      const fecharLightbox = () => lightbox.classList.add('oculto');
+      lightboxFechar.addEventListener('click', fecharLightbox);
+      lightbox.addEventListener('click', (e) => { if (e.target === lightbox) fecharLightbox(); });
+      document.addEventListener('keydown', (e) => { if (e.key === 'Escape') fecharLightbox(); });
+
+      // 4. Envio do Formulário direto para o WhatsApp
+      const formEncomenda = document.getElementById('form-encomenda');
+      formEncomenda.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const nome = document.getElementById('nome').value.trim();
+        const email = document.getElementById('email').value.trim();
+        const dataRaw = document.getElementById('data-agendamento').value;
+        const dataFormatada = dataRaw ? dataRaw.split('-').reverse().join('/') : 'A combinar';
+        const produto = document.getElementById('tipo-produto').value;
+        const detalhes = document.getElementById('mensagem').value.trim() || 'Sem observações adicionais.';
+
+        const textoWhatsApp = `Olá, Ateliê Ki Fofa! 🧶✨ Gostaria de solicitar um agendamento de encomenda:\n\n` +
+          `*Nome:* ${nome}\n` +
+          `*E-mail:* ${email}\n` +
+          `*Produto:* ${produto}\n` +
+          `*Data Pretendida:* ${dataFormatada}\n` +
+          `*Detalhes:* ${detalhes}`;
+
+        const url = `https://wa.me/5516991954414?text=${encodeURIComponent(textoWhatsApp)}`;
+        window.open(url, '_blank', 'noopener,noreferrer');
+      });
+
+      // 5. Controle Persistente de Cookies + Inicialização do Chatbot
+      const bannerCookies = document.getElementById('banner-cookies');
+      const btnAceitar = document.getElementById('btn-aceitar-cookies');
+      let chatbotIniciado = false;
+
+      function iniciarAssistenteUmaVez() {
+        if (!chatbotIniciado && typeof initChatbot === 'function') {
+          initChatbot();
+          chatbotIniciado = true;
+        }
+      }
+
+      if (localStorage.getItem('cookiesAceitos') === 'sim') {
+        document.body.classList.add('cookies-aceitos');
+        bannerCookies.classList.add('oculto');
+        iniciarAssistenteUmaVez();
+      } else {
+        bannerCookies.classList.remove('oculto');
+        iniciarAssistenteUmaVez();
+      }
+
+      btnAceitar.addEventListener('click', () => {
+        localStorage.setItem('cookiesAceitos', 'sim');
+        document.body.classList.add('cookies-aceitos');
+        bannerCookies.classList.add('oculto');
+      });
+    });
+  </script>
+</body>
+</html>
